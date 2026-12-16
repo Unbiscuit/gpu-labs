@@ -1,0 +1,4 @@
+Device: NVIDIA GeForce RTX 4050 Laptop GPU
+Driver: 621.24
+GCC: 16.2.0
+OpenMP threads: 12

@@ -1,0 +1,4 @@
+particles,frame,max_position_error_px,position_rmse_px,image_mae_rgb
+340,96,0,0,0
+1024,96,0,0,0
+2048,96,0,0,0
